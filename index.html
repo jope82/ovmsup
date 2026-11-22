@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="fi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OVMSUp – tietosuoja ja tuki / privacy and support</title>
+<meta name="description" content="OVMSUp: tietosuojaseloste ja tuki. Privacy policy and support for the OVMSUp iOS app.">
+<style>
+  :root {
+    --bg: #f2f2f7; --card: #ffffff; --text: #1c1c1e; --secondary: #6c6c70;
+    --accent: #00a3b4; --line: #d8d8dc;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #000000; --card: #1c1c1e; --text: #f2f2f7; --secondary: #a1a1a6; --accent: #34c8d6; --line: #38383a; }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font: 17px/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    -webkit-text-size-adjust: 100%;
+  }
+  main { max-width: 760px; margin: 0 auto; padding: 40px 16px 64px; }
+  header { margin-bottom: 28px; }
+  h1 { font-size: 34px; line-height: 1.15; margin: 0 0 6px; letter-spacing: -0.02em; }
+  header p { margin: 0; color: var(--secondary); }
+  nav { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px; }
+  nav a {
+    display: inline-block; padding: 7px 14px; border-radius: 999px; background: var(--card);
+    color: var(--accent); text-decoration: none; font-size: 15px; font-weight: 600;
+  }
+  section { background: var(--card); border-radius: 22px; padding: 24px 22px; margin: 18px 0; }
+  h2 { font-size: 24px; margin: 0 0 4px; letter-spacing: -0.01em; }
+  h3 { font-size: 17px; margin: 22px 0 4px; }
+  .lang { font-size: 13px; font-weight: 600; color: var(--secondary); text-transform: uppercase; letter-spacing: 0.06em; margin: 0 0 10px; }
+  p, ul { margin: 8px 0; }
+  ul { padding-left: 22px; }
+  li { margin: 4px 0; }
+  a { color: var(--accent); }
+  .meta { color: var(--secondary); font-size: 15px; }
+  .button {
+    display: inline-block; margin: 10px 0 4px; padding: 11px 20px; border-radius: 14px;
+    background: var(--accent); color: #fff; text-decoration: none; font-weight: 600;
+  }
+  hr { border: 0; border-top: 1px solid var(--line); margin: 26px 0; }
+  footer { color: var(--secondary); font-size: 14px; margin-top: 28px; padding: 0 6px; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>OVMSUp</h1>
+    <p>iPhone- ja iPad-sovellus sähköauton seurantaan ja ilmastoinnin ohjaukseen OVMS-moduulin kautta.<br>
+       iPhone and iPad app for monitoring an electric car and controlling its climate through an OVMS module.</p>
+    <nav>
+      <a href="#tietosuoja">Tietosuoja</a>
+      <a href="#privacy">Privacy</a>
+      <a href="#tuki">Tuki</a>
+      <a href="#support">Support</a>
+    </nav>
+  </header>
+
+  <!-- ===================== TIETOSUOJA (FI) ===================== -->
+  <section id="tietosuoja" lang="fi">
+    <p class="lang">Suomi</p>
+    <h2>Tietosuojaseloste</h2>
+    <p class="meta">Voimassa 22.11.2026 alkaen</p>
+
+    <p>OVMSUp ei kerää, tallenna eikä lähetä mitään tietoja sovelluksen kehittäjälle. Sovelluksessa ei ole
+       analytiikkaa, mainoksia, seurantaa eikä käyttäjätiliä.</p>
+
+    <h3>Mitä tietoja sovellus käsittelee</h3>
+    <ul>
+      <li><strong>Auton tiedot</strong> (esim. akun varaus, lataus, lämpötilat, ovet, sijainti) haetaan suoraan
+          laitteelta <strong>itse valitsemallesi OVMS-palvelimelle</strong> ja näytetään vain laitteellasi.
+          Tiedot eivät kulje kehittäjän palvelimien kautta.</li>
+      <li><strong>Palvelimen asetukset ja ajoneuvon salasana</strong> tallennetaan vain laitteellesi: asetukset
+          sovelluksen omiin asetuksiin ja salasana laitteen avainnippuun (Keychain).</li>
+      <li><strong>Kartta ja osoite:</strong> auton sijainti näytetään Applen kartalla, ja osoite haetaan Applen
+          paikannuspalvelusta (käänteinen geokoodaus). Näihin pyyntöihin sovelletaan
+          <a href="https://www.apple.com/legal/privacy/">Applen tietosuojakäytäntöä</a>.</li>
+      <li><strong>Ilmoitukset</strong> (esim. lataus valmis) luodaan laitteella itsessään; niitä ei lähetetä
+          minkään ulkoisen palvelun kautta.</li>
+      <li><strong>Demotila</strong> ei ota yhteyttä mihinkään palvelimeen.</li>
+    </ul>
+
+    <h3>OVMS-palvelin</h3>
+    <p>Valitsemasi OVMS-palvelin (esimerkiksi Open Vehicles -projektin <code>api.openvehicles.com</code> tai
+       oma palvelimesi) välittää tiedot autosi OVMS-moduulin ja sovelluksen välillä. Palvelimen ylläpitäjän
+       tietosuojakäytäntö koskee palvelimella käsiteltäviä tietoja; OVMSUpin kehittäjä ei ylläpidä näitä palvelimia.</p>
+
+    <h3>Tietojen poistaminen</h3>
+    <p>Kaikki sovelluksen tallentamat tiedot poistuvat, kun poistat sovelluksen laitteelta.</p>
+
+    <h3>Lapset</h3>
+    <p>Sovellusta ei ole suunnattu lapsille, eikä se kerää tietoja keneltäkään.</p>
+
+    <h3>Muutokset ja yhteystiedot</h3>
+    <p>Jos tämä seloste muuttuu, päivitetty versio julkaistaan tällä sivulla. Kysymykset:
+       <a href="https://github.com/jope82/ovmsup/issues">GitHub Issues</a>.</p>
+  </section>
+
+  <!-- ===================== PRIVACY (EN) ===================== -->
+  <section id="privacy" lang="en">
+    <p class="lang">English</p>
+    <h2>Privacy Policy</h2>
+    <p class="meta">Effective 22 November 2026</p>
+
+    <p>OVMSUp does not collect, store or send any data to the app’s developer. The app contains no analytics,
+       advertising, tracking or user accounts.</p>
+
+    <h3>What data the app handles</h3>
+    <ul>
+      <li><strong>Vehicle data</strong> (for example battery level, charging, temperatures, doors, location) is
+          fetched directly from your device from <strong>the OVMS server you choose</strong> and is shown only on
+          your device. It never passes through the developer’s servers.</li>
+      <li><strong>Server settings and the vehicle password</strong> are stored only on your device: settings in
+          the app’s own preferences and the password in the device keychain.</li>
+      <li><strong>Map and address:</strong> the car’s location is shown on an Apple map, and its address is looked
+          up with Apple’s geocoding service. These requests are covered by
+          <a href="https://www.apple.com/legal/privacy/">Apple’s Privacy Policy</a>.</li>
+      <li><strong>Notifications</strong> (for example charging finished) are created on the device itself and are
+          not sent through any external service.</li>
+      <li><strong>Demo mode</strong> does not connect to any server.</li>
+    </ul>
+
+    <h3>OVMS server</h3>
+    <p>The OVMS server you choose (for example the Open Vehicles project’s <code>api.openvehicles.com</code> or
+       your own server) relays data between your car’s OVMS module and the app. The server operator’s privacy
+       policy applies to data handled on that server; the developer of OVMSUp does not operate these servers.</p>
+
+    <h3>Deleting data</h3>
+    <p>All data stored by the app is removed when you delete the app from your device.</p>
+
+    <h3>Children</h3>
+    <p>The app is not directed at children and does not collect data from anyone.</p>
+
+    <h3>Changes and contact</h3>
+    <p>If this policy changes, the updated version will be published on this page. Questions:
+       <a href="https://github.com/jope82/ovmsup/issues">GitHub Issues</a>.</p>
+  </section>
+
+  <!-- ===================== TUKI (FI) ===================== -->
+  <section id="tuki" lang="fi">
+    <p class="lang">Suomi</p>
+    <h2>Tuki</h2>
+    <p>OVMSUp näyttää auton tilan (akku, lataus, lämpötilat, ovet, renkaat, sijainti, akun kunto) ja
+       käynnistää ilmastoinnin OVMS v3 -moduulin ja OVMS v2 -palvelinprotokollan kautta. Sovellus on tehty
+       Volkswagen e-up! -sähköautolle.</p>
+
+    <h3>Mitä tarvitset</h3>
+    <ul>
+      <li>Autoon asennettu <a href="https://www.openvehicles.com/">OVMS v3 -moduuli</a>, jossa VW e-Up -tuki on käytössä.</li>
+      <li>Moduulissa määritetty OVMS-palvelin (Config → Server V2), ajoneuvotunnus (Vehicle ID) ja ajoneuvon salasana.</li>
+      <li>Ilmastoinnin ohjaukseen: CAN-kirjoitus sallittu (VW e-Up → Features) ja T26-liitäntä käytössä.</li>
+      <li>Akun kuntotiedot vaativat OBD-liitännän ja laiteohjelmiston, jossa on akun ikätiedot.</li>
+    </ul>
+
+    <h3>Käyttöönotto</h3>
+    <p>Avaa Asetukset ja anna sama palvelin, ajoneuvotunnus ja salasana kuin moduulin Server V2 -asetuksissa.
+       Voit myös kokeilla kaikkia toimintoja ilman autoa kytkemällä <strong>Demotilan</strong> päälle.</p>
+
+    <h3>Vianetsintä</h3>
+    <ul>
+      <li><strong>”Palvelin hylkäsi kirjautumisen”</strong>: tarkista ajoneuvotunnus ja salasana.</li>
+      <li><strong>”Auto ei ole linjoilla”</strong>: moduulilla ei ole yhteyttä palvelimeen (esim. ei mobiiliverkkoa).</li>
+      <li><strong>Ilmastointi ei käynnisty</strong>: tarkista CAN-kirjoitusoikeus ja T26-liitäntä moduulin asetuksista.</li>
+    </ul>
+
+    <h3>Ota yhteyttä</h3>
+    <p>Kysymykset, vikailmoitukset ja toiveet GitHubin Issues-sivulle (vaatii GitHub-tilin):</p>
+    <a class="button" href="https://github.com/jope82/ovmsup/issues">Avaa GitHub Issues</a>
+  </section>
+
+  <!-- ===================== SUPPORT (EN) ===================== -->
+  <section id="support" lang="en">
+    <p class="lang">English</p>
+    <h2>Support</h2>
+    <p>OVMSUp shows your car’s status (battery, charging, temperatures, doors, tyres, location, battery health)
+       and starts the climate control through an OVMS v3 module using the OVMS v2 server protocol. The app is
+       made for the Volkswagen e-up! electric car.</p>
+
+    <h3>What you need</h3>
+    <ul>
+      <li>An <a href="https://www.openvehicles.com/">OVMS v3 module</a> installed in the car with VW e-Up support enabled.</li>
+      <li>An OVMS server configured in the module (Config → Server V2), a vehicle ID and the vehicle password.</li>
+      <li>For climate control: CAN write access allowed (VW e-Up → Features) and the T26 connection enabled.</li>
+      <li>Battery health data requires the OBD connection and firmware with battery ageing data.</li>
+    </ul>
+
+    <h3>Getting started</h3>
+    <p>Open Settings and enter the same server, vehicle ID and password as in the module’s Server V2 settings.
+       You can also try every feature without a car by turning on <strong>Demo mode</strong>.</p>
+
+    <h3>Troubleshooting</h3>
+    <ul>
+      <li><strong>“The server rejected the login”</strong>: check the vehicle ID and password.</li>
+      <li><strong>“Car is offline”</strong>: the module has no connection to the server (for example no mobile network).</li>
+      <li><strong>Climate does not start</strong>: check CAN write access and the T26 connection in the module settings.</li>
+    </ul>
+
+    <h3>Contact</h3>
+    <p>Questions, bug reports and feature requests on the GitHub Issues page (requires a GitHub account):</p>
+    <a class="button" href="https://github.com/jope82/ovmsup/issues">Open GitHub Issues</a>
+  </section>
+
+  <footer>
+    OVMSUp on itsenäinen sovellus, eikä se liity Volkswagen AG:hen tai Open Vehicles -projektiin.
+    Volkswagen ja e-up! ovat Volkswagen AG:n tavaramerkkejä.<br>
+    OVMSUp is an independent app and is not affiliated with Volkswagen AG or the Open Vehicles project.
+    Volkswagen and e-up! are trademarks of Volkswagen AG.
+  </footer>
+</main>
+</body>
+</html>
