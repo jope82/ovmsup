@@ -154,15 +154,18 @@
   <section id="tuki" lang="fi">
     <p class="lang">Suomi</p>
     <h2>Tuki</h2>
-    <p>OVMSUp näyttää auton tilan (akku, lataus, lämpötilat, ovet, renkaat, sijainti, akun kunto) ja
-       käynnistää ilmastoinnin OVMS v3 -moduulin ja OVMS v2 -palvelinprotokollan kautta. Sovellus on tehty
-       Volkswagen e-up! -sähköautolle.</p>
+    <p>OVMSUp näyttää auton tilan (akku, lataus, lämpötilat, ovet, renkaat, sijainti, akun kunto),
+       käynnistää ja ajastaa ilmastoinnin sekä näyttää moduulin tiedot ja yhteydet OVMS v3 -moduulin ja
+       OVMS v2 -palvelinprotokollan kautta. Sovelluksella voi myös päivittää moduulin laiteohjelmiston.
+       Sovellus on tehty Volkswagen e-up! -sähköautolle.</p>
 
     <h3>Mitä tarvitset</h3>
     <ul>
       <li>Autoon asennettu <a href="https://www.openvehicles.com/">OVMS v3 -moduuli</a>, jossa VW e-Up -tuki on käytössä.</li>
       <li>Moduulissa määritetty OVMS-palvelin (Config → Server V2), ajoneuvotunnus (Vehicle ID) ja ajoneuvon salasana.</li>
       <li>Ilmastoinnin ohjaukseen: CAN-kirjoitus sallittu (VW e-Up → Features) ja T26-liitäntä käytössä.</li>
+      <li>Ajastettu esilämmitys ja ilmastoinnin keston valinta vaativat moduulin laiteohjelmiston 3.3.006 tai
+          uudemman. Vanhemmalla ilmastointi käynnistyy aina lyhyenä.</li>
       <li>Akun kuntotiedot vaativat OBD-liitännän ja laiteohjelmiston, jossa on akun ikätiedot.</li>
     </ul>
 
@@ -175,6 +178,10 @@
       <li><strong>”Palvelin hylkäsi kirjautumisen”</strong>: tarkista ajoneuvotunnus ja salasana.</li>
       <li><strong>”Auto ei ole linjoilla”</strong>: moduulilla ei ole yhteyttä palvelimeen (esim. ei mobiiliverkkoa).</li>
       <li><strong>Ilmastointi ei käynnisty</strong>: tarkista CAN-kirjoitusoikeus ja T26-liitäntä moduulin asetuksista.</li>
+      <li><strong>Ajastettu esilämmitys -painike ei näy</strong>: T26-liitäntä ei ole käytössä tai moduulin
+          laiteohjelmisto on vanhempi kuin 3.3.006.</li>
+      <li><strong>Uusin laiteohjelmisto ei mahdu moduuliin</strong>: moduulin osiotaulukko on päivitettävä
+          moduulin web-käyttöliittymässä (Config → Partitioning). Sovellus ei päivitä osiotaulukkoa itse.</li>
     </ul>
 
     <h3>Ota yhteyttä</h3>
@@ -186,15 +193,18 @@
   <section id="support" lang="en">
     <p class="lang">English</p>
     <h2>Support</h2>
-    <p>OVMSUp shows your car’s status (battery, charging, temperatures, doors, tyres, location, battery health)
-       and starts the climate control through an OVMS v3 module using the OVMS v2 server protocol. The app is
-       made for the Volkswagen e-up! electric car.</p>
+    <p>OVMSUp shows your car’s status (battery, charging, temperatures, doors, tyres, location, battery health),
+       starts and schedules the climate control, and shows the module’s details and connections through an
+       OVMS v3 module using the OVMS v2 server protocol. You can also update the module’s firmware with the app.
+       The app is made for the Volkswagen e-up! electric car.</p>
 
     <h3>What you need</h3>
     <ul>
       <li>An <a href="https://www.openvehicles.com/">OVMS v3 module</a> installed in the car with VW e-Up support enabled.</li>
       <li>An OVMS server configured in the module (Config → Server V2), a vehicle ID and the vehicle password.</li>
       <li>For climate control: CAN write access allowed (VW e-Up → Features) and the T26 connection enabled.</li>
+      <li>Scheduled preconditioning and choosing the climate duration require module firmware 3.3.006 or
+          later. With older firmware, climate control always starts as a short session.</li>
       <li>Battery health data requires the OBD connection and firmware with battery ageing data.</li>
     </ul>
 
@@ -207,6 +217,10 @@
       <li><strong>“The server rejected the login”</strong>: check the vehicle ID and password.</li>
       <li><strong>“Car is offline”</strong>: the module has no connection to the server (for example no mobile network).</li>
       <li><strong>Climate does not start</strong>: check CAN write access and the T26 connection in the module settings.</li>
+      <li><strong>The Scheduled preconditioning button is missing</strong>: the T26 connection is not enabled or the
+          module firmware is older than 3.3.006.</li>
+      <li><strong>The latest firmware does not fit in the module</strong>: the module’s partition table must be
+          updated in the module’s web interface (Config → Partitioning). The app does not update the partition table.</li>
     </ul>
 
     <h3>Contact</h3>
